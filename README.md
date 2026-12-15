@@ -75,3 +75,4 @@ Mic levels and pan are saved per snapshot, so each patch can keep its own blend.
 Kontakt is a trademark of Native Instruments. Soundiron Emotional Piano is a product of Soundiron. Windows is a trademark of Microsoft. Sample content and patch names belong to their respective owners.
 
 <!-- m:99d5deeccc -->
+
